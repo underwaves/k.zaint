@@ -1,0 +1,5 @@
+# คัดลอกไฟล์นี้เป็น .dev.vars สำหรับรันทดสอบในเครื่อง (อยู่ใน .gitignore แล้ว)
+# สำหรับ Production ให้ตั้งรหัสผ่านผ่านคำสั่ง:
+#   npx wrangler secret put ADMIN_BOOTSTRAP_PASSWORD
+ADMIN_BOOTSTRAP_USERNAME=admin
+ADMIN_BOOTSTRAP_PASSWORD=
